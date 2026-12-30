@@ -109,8 +109,8 @@ by The World Bank.
 
 ## Authors
 
-- Oriol Figueras Ollé
-- Miguel Arlindo Correia Salgueiro
+- Oriol Figueras Ollé (https://github.com/Oriol342)
+- Miguel Arlindo Correia Salgueiro (https://github.com/miguelcorreiasalgueiro)
 
 ## License
 
